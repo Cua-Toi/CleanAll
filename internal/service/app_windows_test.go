@@ -346,7 +346,7 @@ func TestDrives(t *testing.T) {
 		t.Fatal(st, err)
 	}
 	env := e.options(st).Env
-	if env.On(filepath.Join(d, "x")) || !env.On(filepath.Join(box, "Drives", "E", "x")) || !env.On(env.Home) {
+	if env.On(filepath.Join(d, "x")) || !env.On(filepath.Join(filepath.Dir(filepath.Clean(d)), "E", "x")) || !env.On(env.Home) {
 		t.Fatal("tắt nhầm ổ")
 	}
 	if st, _ = a.SetDrive(strings.ToLower(d), true); len(st.DrivesOff) != 0 {

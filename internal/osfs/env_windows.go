@@ -118,6 +118,9 @@ func localDrives(system string) []string {
 
 func SandboxEnv(root string) Env {
 	root, _ = filepath.Abs(root)
+	if long, err := Real(root); err == nil { // TEMP có thể viết kiểu RUNNER~1, còn lớp bảo vệ so với tên đầy đủ
+		root = long
+	}
 	home := filepath.Join(root, "Users", "thu")
 	e := Env{
 		Home:        home,
