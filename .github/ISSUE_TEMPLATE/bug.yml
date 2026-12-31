@@ -1,0 +1,18 @@
+name: Bug report / Báo lỗi
+description: Something doesn't work, or CleanAll deleted something it shouldn't have
+body:
+  - type: textarea
+    id: what
+    attributes: { label: What happened? / Chuyện gì đã xảy ra?, description: What you did, what you expected and what you saw. }
+    validations: { required: true }
+  - type: input
+    id: version
+    attributes: { label: CleanAll version / Phiên bản, description: At the bottom of Settings, placeholder: 1.3.0 }
+    validations: { required: true }
+  - type: input
+    id: os
+    attributes: { label: Operating system / Hệ điều hành, placeholder: Windows 11 24H2 or macOS 15.1 (Apple silicon) }
+    validations: { required: true }
+  - type: textarea
+    id: log
+    attributes: { label: Log / Nhật ký, description: Optional. Logs contain your file names; remove anything private. / Nhật ký có tên file của bạn, hãy xoá phần riêng tư., render: text }

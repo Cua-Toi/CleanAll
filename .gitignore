@@ -1,0 +1,9 @@
+.cache/
+/bin/
+frontend/node_modules/
+frontend/dist/
+*.syso
+/shots/
+build/version.h
+sandbox-*/
+.DS_Store

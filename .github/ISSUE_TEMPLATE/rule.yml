@@ -1,0 +1,11 @@
+name: Suggest something to clean / Đề xuất mục cần dọn
+description: A cache or leftover CleanAll doesn't know about
+body:
+  - type: input
+    id: path
+    attributes: { label: Path / Đường dẫn, placeholder: "%LOCALAPPDATA%\\Example\\Cache" }
+    validations: { required: true }
+  - type: textarea
+    id: why
+    attributes: { label: What is it and what happens if it is deleted? / Nó là gì, xoá thì sao?, description: Please link to documentation if you can. }
+    validations: { required: true }
